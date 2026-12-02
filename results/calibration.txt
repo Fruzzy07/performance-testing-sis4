@@ -1,0 +1,7 @@
+python 3.10.8 on win32
+
+time.sleep(0.050)            n=200  mean= 61.54  p50= 61.50  p95= 63.40  p99= 64.35  max= 67.85 ms
+time.sleep(0.080)            n=200  mean= 93.44  p50= 92.68  p95= 99.90  p99=121.01  max=151.19 ms
+
+GET /items (1 client)        n=200  mean= 61.99  p50= 61.78  p95= 64.31  p99= 70.73  max= 94.86 ms
+GET /items/42 (1 client)     n=200  mean= 92.84  p50= 92.43  p95= 95.53  p99=107.68  max=123.16 ms

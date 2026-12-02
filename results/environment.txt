@@ -1,0 +1,10 @@
+﻿Recorded:        2026-12-02 01:42:06 +05:00
+OS:              Майкрософт Windows 10 Домашняя для одного языка 10.0.19045
+CPU:             13th Gen Intel(R) Core(TM) i5-13420H (8 cores, 12 logical)
+RAM:             15.7 GB
+Python:          Python 3.10.8
+Locust:          locust 2.46.0 from C:\Users\Yernur\AppData\Local\Programs\Python\Python310\lib\site-packages\locust (Python 3.10.8)
+Target:          target.py --workers 5 --list-seconds 0.05 --detail-seconds 0.08 on 127.0.0.1:8000
+Load generator:  Locust, same machine, single process
+Run time:        60s per level, stats reset after ramp-up (--reset-stats), cooldown 10s
+Levels:          20, 50, 100, 150, 200 users
